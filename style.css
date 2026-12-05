@@ -46,6 +46,7 @@ h1 {
 
 table {
   width: 100%;
+  table-layout: fixed;
   margin-top: 12px;
   border-spacing: 6px;
 }
