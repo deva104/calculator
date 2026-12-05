@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Calculator</h1>
+
+    <form name="calculator" onsubmit="return false;">
+      <p id="expression"></p>
+      <input type="text" id="screen" name="screen" value="0" readonly>
+
+      <table>
+        <tr>
+          <td><input type="button" class="clear" value="AC" onclick="allClear()"></td>
+          <td><input type="button" class="clear" value="C" onclick="clearEntry()"></td>
+          <td><input type="button" class="operator" value="%" onclick="percentage()"></td>
+          <td><input type="button" class="operator" value="&divide;" onclick="pressOperator('/')"></td>
+        </tr>
+        <tr>
+          <td><input type="button" value="7" onclick="pressNumber('7')"></td>
+          <td><input type="button" value="8" onclick="pressNumber('8')"></td>
+          <td><input type="button" value="9" onclick="pressNumber('9')"></td>
+          <td><input type="button" class="operator" value="&times;" onclick="pressOperator('*')"></td>
+        </tr>
+        <tr>
+          <td><input type="button" value="4" onclick="pressNumber('4')"></td>
+          <td><input type="button" value="5" onclick="pressNumber('5')"></td>
+          <td><input type="button" value="6" onclick="pressNumber('6')"></td>
+          <td><input type="button" class="operator" value="&minus;" onclick="pressOperator('-')"></td>
+        </tr>
+        <tr>
+          <td><input type="button" value="1" onclick="pressNumber('1')"></td>
+          <td><input type="button" value="2" onclick="pressNumber('2')"></td>
+          <td><input type="button" value="3" onclick="pressNumber('3')"></td>
+          <td><input type="button" class="operator" value="+" onclick="pressOperator('+')"></td>
+        </tr>
+        <tr>
+          <td colspan="2"><input type="button" value="0" onclick="pressNumber('0')"></td>
+          <td><input type="button" value="." onclick="pressDecimal()"></td>
+          <td><input type="button" class="equal" value="=" onclick="pressEquals()"></td>
+        </tr>
+      </table>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
